@@ -1,0 +1,12 @@
+torch
+torchaudio
+librosa>=0.10
+soundfile
+numpy
+scipy
+pandas
+matplotlib
+tqdm
+pesq
+pystoi
+descript-audio-codec

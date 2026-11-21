@@ -1,0 +1,11 @@
+# raw and derived audio are copyrighted (TRT archive, Tahir Aydogdu recordings) - never commit
+data/
+*.mp3
+*.wav
+*.flac
+*.m4a
+.venv/
+__pycache__/
+*.pt
+runs/
+.DS_Store
