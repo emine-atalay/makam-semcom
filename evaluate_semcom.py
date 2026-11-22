@@ -37,9 +37,16 @@ def lsd(ref, est):
     return float(np.mean(np.sqrt(d.mean(axis=0))))
 
 
-def pitch_hist(y, bins=48):
-    f0, v, _ = librosa.pyin(y, fmin=65, fmax=1600, sr=SR, frame_length=2048, hop_length=256)
-    f0 = f0[v & ~np.isnan(f0)]
+def pitch_hist(y, bins=48, rms_gate_db=-40.0):
+    """Octave-folded pitch-class histogram (bins per octave, A4 = 440 Hz reference) from YIN f0
+    on frames whose energy is within rms_gate_db of the clip maximum. Used to check that the
+    microtonal pitch distribution (makam intervals) survives transmission."""
+    f0 = librosa.yin(y, fmin=65, fmax=1600, sr=SR, frame_length=2048, hop_length=256)
+    rms = librosa.feature.rms(y=y, frame_length=2048, hop_length=256)[0]
+    n = min(len(f0), len(rms))
+    f0, rms = f0[:n], rms[:n]
+    keep = 20 * np.log10(rms / (rms.max() + 1e-12) + 1e-12) > rms_gate_db
+    f0 = f0[keep & np.isfinite(f0)]
     h = np.zeros(bins)
     if f0.size:
         idx = np.round((1200 * np.log2(f0 / 440.0) % 1200) / (1200 / bins)).astype(int) % bins
@@ -70,7 +77,7 @@ def main():
     ap.add_argument("--losses", default="0,0.05,0.1,0.2,0.3")
     ap.add_argument("--burst", action="store_true", help="Gilbert-Elliott burst loss instead of i.i.d.")
     ap.add_argument("--seed", type=int, default=0)
-    ap.add_argument("--pitch", action="store_true", help="also compute pitch-histogram distance (slow)")
+    ap.add_argument("--pitch", action="store_true", help="also compute pitch-histogram distance (makam check)")
     ap.add_argument("--device", default="auto")
     a = ap.parse_args()
 
