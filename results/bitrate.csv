@@ -1,0 +1,6 @@
+method,payload_kbps,pcm_kbps,share_of_pcm,bandwidth_reduction
+Proposed,6.0,256,2.34,97.66
+DAC-16k codes,6.0,256,2.34,97.66
+Opus,12.0,256,4.69,95.31
+AAC-LC,24.0,256,9.38,90.62
+Ablation,12.8,256,5.0,95.0

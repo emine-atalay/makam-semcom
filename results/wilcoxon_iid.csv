@@ -1,0 +1,81 @@
+other,loss,metric,n_pairs,median_diff,proposed_better,p_value
+AAC-LC 24 kbps (frame repeat),0.0,pesq,1000,-0.2382,False,4.977254615604844e-110
+AAC-LC 24 kbps (frame repeat),0.0,stoi,1000,-0.0773,False,3.325149929603691e-165
+AAC-LC 24 kbps (frame repeat),0.0,lsd,1000,0.095,False,3.6952132901549657e-09
+AAC-LC 24 kbps (frame repeat),0.0,pitch_hist_l1,1000,0.1478,False,3.4367556594401673e-165
+AAC-LC 24 kbps (frame repeat),0.05,pesq,1000,-0.174,False,4.436907194961393e-43
+AAC-LC 24 kbps (frame repeat),0.05,stoi,1000,-0.0661,False,8.38513744633461e-116
+AAC-LC 24 kbps (frame repeat),0.05,lsd,1000,-0.0621,True,0.0009394342286630626
+AAC-LC 24 kbps (frame repeat),0.05,pitch_hist_l1,1000,0.13,False,2.4510383137302694e-160
+AAC-LC 24 kbps (frame repeat),0.1,pesq,1000,-0.0766,False,3.3242656162001303e-13
+AAC-LC 24 kbps (frame repeat),0.1,stoi,1000,-0.0493,False,3.9578258721688845e-50
+AAC-LC 24 kbps (frame repeat),0.1,lsd,1000,-0.2115,True,3.4386945957746437e-29
+AAC-LC 24 kbps (frame repeat),0.1,pitch_hist_l1,1000,0.1169,False,4.1289057994198415e-150
+AAC-LC 24 kbps (frame repeat),0.2,pesq,1000,-0.0341,False,1.6994712523816807e-05
+AAC-LC 24 kbps (frame repeat),0.2,stoi,1000,-0.0137,False,0.6356758075361187
+AAC-LC 24 kbps (frame repeat),0.2,lsd,1000,-0.499,True,1.801677864172743e-92
+AAC-LC 24 kbps (frame repeat),0.2,pitch_hist_l1,1000,0.1008,False,6.598702821223198e-119
+AAC-LC 24 kbps (frame repeat),0.3,pesq,1000,-0.0391,False,2.2803860233573543e-08
+AAC-LC 24 kbps (frame repeat),0.3,stoi,1000,0.0246,True,3.9531342708992165e-38
+AAC-LC 24 kbps (frame repeat),0.3,lsd,1000,-0.7581,True,6.66176935331339e-120
+AAC-LC 24 kbps (frame repeat),0.3,pitch_hist_l1,1000,0.0932,False,4.130130498227034e-95
+Ablation: semantic VAE 12.8 kbps,0.0,pesq,1000,1.6095,True,3.325149929603691e-165
+Ablation: semantic VAE 12.8 kbps,0.0,stoi,1000,0.2182,True,3.325149929603691e-165
+Ablation: semantic VAE 12.8 kbps,0.0,lsd,1000,-0.9747,True,3.325149929603691e-165
+Ablation: semantic VAE 12.8 kbps,0.0,pitch_hist_l1,1000,-0.3761,True,4.215057706443947e-165
+Ablation: semantic VAE 12.8 kbps,0.05,pesq,1000,1.1619,True,3.325853504707677e-165
+Ablation: semantic VAE 12.8 kbps,0.05,stoi,1000,0.2052,True,3.325853504707677e-165
+Ablation: semantic VAE 12.8 kbps,0.05,lsd,1000,-0.9099,True,3.325853504707677e-165
+Ablation: semantic VAE 12.8 kbps,0.05,pitch_hist_l1,1000,-0.3575,True,8.431004339663667e-165
+Ablation: semantic VAE 12.8 kbps,0.1,pesq,1000,0.8368,True,3.521098799203956e-165
+Ablation: semantic VAE 12.8 kbps,0.1,stoi,1000,0.1927,True,3.3258591189345135e-165
+Ablation: semantic VAE 12.8 kbps,0.1,lsd,1000,-0.846,True,3.3258591189345135e-165
+Ablation: semantic VAE 12.8 kbps,0.1,pitch_hist_l1,1000,-0.346,True,3.659398492716089e-164
+Ablation: semantic VAE 12.8 kbps,0.2,pesq,1000,0.4339,True,2.6390504399048683e-163
+Ablation: semantic VAE 12.8 kbps,0.2,stoi,1000,0.1636,True,3.3358599511910646e-165
+Ablation: semantic VAE 12.8 kbps,0.2,lsd,1000,-0.6778,True,1.5036262665290822e-164
+Ablation: semantic VAE 12.8 kbps,0.2,pitch_hist_l1,1000,-0.3265,True,5.1162837755222915e-164
+Ablation: semantic VAE 12.8 kbps,0.3,pesq,1000,0.2169,True,1.5016558373642614e-153
+Ablation: semantic VAE 12.8 kbps,0.3,stoi,1000,0.1325,True,4.137129078271337e-164
+Ablation: semantic VAE 12.8 kbps,0.3,lsd,1000,-0.4249,True,3.5630598837714517e-122
+Ablation: semantic VAE 12.8 kbps,0.3,pitch_hist_l1,1000,-0.3021,True,6.772636649410661e-162
+DAC-16k codes 6 kbps (frame repeat),0.0,pesq,1000,0.0,False,0.5123555551213048
+DAC-16k codes 6 kbps (frame repeat),0.0,stoi,1000,0.0,True,0.03254173543232418
+DAC-16k codes 6 kbps (frame repeat),0.0,lsd,1000,0.0,False,0.12942497848925977
+DAC-16k codes 6 kbps (frame repeat),0.0,pitch_hist_l1,1000,0.0,,
+DAC-16k codes 6 kbps (frame repeat),0.05,pesq,1000,0.289,True,7.578221694643353e-143
+DAC-16k codes 6 kbps (frame repeat),0.05,stoi,1000,0.0196,True,9.351567838130519e-142
+DAC-16k codes 6 kbps (frame repeat),0.05,lsd,1000,-0.1691,True,2.8138436504657883e-157
+DAC-16k codes 6 kbps (frame repeat),0.05,pitch_hist_l1,1000,-0.0202,True,9.886460442287492e-54
+DAC-16k codes 6 kbps (frame repeat),0.1,pesq,1000,0.4001,True,8.180137187972254e-158
+DAC-16k codes 6 kbps (frame repeat),0.1,stoi,1000,0.0392,True,7.897972037062798e-159
+DAC-16k codes 6 kbps (frame repeat),0.1,lsd,1000,-0.3809,True,5.19341300908263e-164
+DAC-16k codes 6 kbps (frame repeat),0.1,pitch_hist_l1,1000,-0.0478,True,1.42980557668432e-84
+DAC-16k codes 6 kbps (frame repeat),0.2,pesq,1000,0.371,True,5.102919247506251e-163
+DAC-16k codes 6 kbps (frame repeat),0.2,stoi,1000,0.0689,True,2.9915114843876017e-163
+DAC-16k codes 6 kbps (frame repeat),0.2,lsd,1000,-0.7247,True,1.1689831171977626e-164
+DAC-16k codes 6 kbps (frame repeat),0.2,pitch_hist_l1,1000,-0.1079,True,2.4067450208204528e-116
+DAC-16k codes 6 kbps (frame repeat),0.3,pesq,1000,0.2767,True,3.7741965912785456e-160
+DAC-16k codes 6 kbps (frame repeat),0.3,stoi,1000,0.0866,True,4.2784127494659173e-162
+DAC-16k codes 6 kbps (frame repeat),0.3,lsd,1000,-1.0663,True,3.2562296715521815e-164
+DAC-16k codes 6 kbps (frame repeat),0.3,pitch_hist_l1,1000,-0.1581,True,2.4070439530150952e-139
+Opus 12 kbps (libopus PLC),0.0,pesq,1000,1.1607,True,3.365325267791431e-165
+Opus 12 kbps (libopus PLC),0.0,stoi,1000,0.0593,True,3.3451773664346475e-165
+Opus 12 kbps (libopus PLC),0.0,lsd,1000,-1.6787,True,3.3552362139226143e-165
+Opus 12 kbps (libopus PLC),0.0,pitch_hist_l1,1000,-0.0129,True,4.24360562520846e-08
+Opus 12 kbps (libopus PLC),0.05,pesq,1000,0.9955,True,3.406704079336226e-165
+Opus 12 kbps (libopus PLC),0.05,stoi,1000,0.078,True,3.355946138042403e-165
+Opus 12 kbps (libopus PLC),0.05,lsd,1000,-1.7911,True,3.345885167884227e-165
+Opus 12 kbps (libopus PLC),0.05,pitch_hist_l1,1000,-0.0263,True,2.4017999629192104e-17
+Opus 12 kbps (libopus PLC),0.1,pesq,1000,0.8112,True,6.455840640940111e-165
+Opus 12 kbps (libopus PLC),0.1,stoi,1000,0.095,True,3.761507838518013e-165
+Opus 12 kbps (libopus PLC),0.1,lsd,1000,-1.9451,True,3.3358599511910646e-165
+Opus 12 kbps (libopus PLC),0.1,pitch_hist_l1,1000,-0.0297,True,1.5232187084726265e-23
+Opus 12 kbps (libopus PLC),0.2,pesq,1000,0.5347,True,6.752964038813023e-165
+Opus 12 kbps (libopus PLC),0.2,stoi,1000,0.1195,True,3.416955374828114e-165
+Opus 12 kbps (libopus PLC),0.2,lsd,1000,-2.17,True,3.3358599511910646e-165
+Opus 12 kbps (libopus PLC),0.2,pitch_hist_l1,1000,-0.0443,True,3.877541374064665e-31
+Opus 12 kbps (libopus PLC),0.3,pesq,1000,0.3351,True,1.2745929381418385e-160
+Opus 12 kbps (libopus PLC),0.3,stoi,1000,0.1314,True,4.585621019897606e-165
+Opus 12 kbps (libopus PLC),0.3,lsd,1000,-2.4091,True,3.5529556066938113e-165
+Opus 12 kbps (libopus PLC),0.3,pitch_hist_l1,1000,-0.0617,True,1.3034279339624794e-41

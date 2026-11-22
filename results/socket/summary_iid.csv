@@ -1,0 +1,11 @@
+method,loss,loss_measured,late,net_delay_ms,e2e_latency_ms,rtf,pesq,stoi,lsd
+DAC 6 kbps + frame repeat,0.0,0.0,0,40.163,303.793,0.047,3.264,0.888,10.706
+DAC 6 kbps + frame repeat,0.05,0.045,0,39.913,303.764,0.047,2.47,0.841,11.005
+DAC 6 kbps + frame repeat,0.1,0.105,1,40.219,303.783,0.047,1.843,0.778,11.508
+DAC 6 kbps + frame repeat,0.2,0.213,0,40.156,303.77,0.047,1.433,0.668,12.294
+DAC 6 kbps + frame repeat,0.3,0.303,0,40.223,303.739,0.047,1.248,0.595,13.074
+Proposed: DAC 6 kbps + learned concealment,0.0,0.0,0,40.163,303.793,0.047,3.264,0.888,10.706
+Proposed: DAC 6 kbps + learned concealment,0.05,0.045,0,39.913,303.764,0.047,2.781,0.865,10.848
+Proposed: DAC 6 kbps + learned concealment,0.1,0.105,1,40.219,303.783,0.047,2.259,0.814,11.048
+Proposed: DAC 6 kbps + learned concealment,0.2,0.213,0,40.156,303.77,0.047,1.791,0.744,11.491
+Proposed: DAC 6 kbps + learned concealment,0.3,0.303,0,40.223,303.739,0.047,1.51,0.682,11.99
