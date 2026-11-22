@@ -1,7 +1,7 @@
 """
 Semantic encoder / decoder for makam audio (Phase 2).
 
-Transmitter:  log-mel (80 x 62.5 fps)  -> VAE encoder -> latent (D x 62.5/stride fps)
+Transmitter:  log-mel (80 x 62.5 fps) or DAC latent (1024 x 50 fps) -> VAE encoder -> latent (D x 62.5/stride fps)
               -> 8-bit uniform quantisation -> packets of P latent frames  ==> network
 Receiver:     received packets (+ loss mask) -> generative decoder -> DAC latent (1024 x 50 fps)
               -> pretrained DAC 16 kHz decoder -> waveform
@@ -10,9 +10,26 @@ The decoder sees which packets were lost (mask channel) and is trained with rand
 i.i.d. and Gilbert-Elliott burst packet loss, so it learns latent-domain concealment.
 """
 import math
+import numpy as np
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
+
+
+def loss_trace(n_packets, rate, burst, rng):
+    """Shared channel model. True = packet lost. i.i.d. or Gilbert-Elliott burst loss with
+    mean burst length 3 packets and stationary loss probability `rate`. rng: numpy Generator."""
+    if not burst:
+        return rng.random(n_packets) < rate
+    p_bg = 1 / 3.0
+    p_gb = min(0.99, rate * p_bg / max(1e-6, 1 - rate))
+    lost = np.zeros(n_packets, bool)
+    state = rng.random() < rate
+    for k in range(n_packets):
+        lost[k] = state
+        u = rng.random()
+        state = (u >= p_bg) if state else (u < p_gb)
+    return lost
 
 
 class ResBlock(nn.Module):
@@ -28,17 +45,19 @@ class ResBlock(nn.Module):
 
 
 class Encoder(nn.Module):
-    def __init__(self, n_mels=80, ch=256, latent_dim=64, stride=2):
+    def __init__(self, n_in=80, ch=256, latent_dim=64, stride=2):
         super().__init__()
-        self.inp = nn.Conv1d(n_mels, ch, 5, padding=2)
+        self.norm_in = nn.GroupNorm(1, n_in)
+        self.inp = nn.Conv1d(n_in, ch, 5, padding=2)
         self.res = nn.Sequential(*[ResBlock(ch, d) for d in (1, 2, 4, 1, 2, 4)])
         self.down = nn.Conv1d(ch, ch, stride * 2, stride=stride, padding=stride // 2) if stride > 1 else nn.Identity()
         self.out = nn.Conv1d(ch, 2 * latent_dim, 1)
 
     def forward(self, mel):
-        h = self.down(self.res(self.inp(mel)))
+        h = self.down(self.res(self.inp(self.norm_in(mel))))
         mu, logvar = self.out(h).chunk(2, dim=1)
-        return mu, logvar.clamp(-10, 5)
+        mu = 3.0 * torch.tanh(mu / 3.0)  # keeps the latent inside the 8-bit quantiser range
+        return mu, logvar.clamp(-10, 2)
 
 
 class Decoder(nn.Module):
@@ -56,11 +75,16 @@ class Decoder(nn.Module):
 
 
 class SemComVAE(nn.Module):
-    def __init__(self, n_mels=80, latent_dim=64, stride=2, bits=8, clip_range=4.0, packet_frames=2):
+    def __init__(self, n_mels=80, latent_dim=64, stride=2, bits=8, clip_range=4.0, packet_frames=2,
+                 input_type="mel"):
+        """input_type 'mel': encoder reads the 80-band log-mel (62.5 fps).
+           input_type 'dac': encoder reads the DAC 16 kHz latent (1024 x 50 fps)."""
         super().__init__()
         self.cfg = dict(n_mels=n_mels, latent_dim=latent_dim, stride=stride, bits=bits,
-                        clip_range=clip_range, packet_frames=packet_frames)
-        self.enc = Encoder(n_mels, latent_dim=latent_dim, stride=stride)
+                        clip_range=clip_range, packet_frames=packet_frames, input_type=input_type)
+        self.in_fps = 62.5 if input_type == "mel" else 50.0
+        n_in = n_mels if input_type == "mel" else 1024
+        self.enc = Encoder(n_in, ch=256 if input_type == "mel" else 512, latent_dim=latent_dim, stride=stride)
         self.dec = Decoder(latent_dim)
         self.bits, self.R, self.P = bits, clip_range, packet_frames
 
@@ -98,14 +122,18 @@ class SemComVAE(nn.Module):
         m = (~lost).float().repeat_interleave(self.P, dim=1)[:, :T]
         return m.unsqueeze(1).to(device)
 
+    def mask_from_trace(self, lost, T, device="cpu"):
+        m = torch.from_numpy(~lost).float().repeat_interleave(self.P)[:T]
+        return m.view(1, 1, -1).to(device)
+
     # ---- receiver ----------------------------------------------------------
     def decode(self, z, mask, n_out):
         return self.dec(z, mask, n_out)
 
-    def bitrate_kbps(self, mel_fps=62.5):
-        return self.cfg["latent_dim"] * self.bits * mel_fps / self.cfg["stride"] / 1000
+    def bitrate_kbps(self):
+        return self.cfg["latent_dim"] * self.bits * self.in_fps / self.cfg["stride"] / 1000
 
-    def forward(self, mel, n_out, loss_rate=0.0, burst=False, train=True):
-        z, mu, logvar = self.encode(mel, train=train)
+    def forward(self, x, n_out, loss_rate=0.0, burst=False, train=True):
+        z, mu, logvar = self.encode(x, train=train)
         mask = self.packet_mask(z.shape[0], z.shape[-1], loss_rate, burst, device=z.device)
         return self.decode(z, mask, n_out), mu, logvar, mask
