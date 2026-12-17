@@ -10,3 +10,5 @@ tqdm
 pesq
 pystoi
 descript-audio-codec
+opuslib
+openpyxl
