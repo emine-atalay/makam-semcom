@@ -1,0 +1,247 @@
+/Users/emineatalay/Projects/github/makam-semcom/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/Users/emineatalay/Projects/github/makam-semcom/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+device mps | train clips 17251 | val clips 512 | params 13.9 M
+transmitted bitrate 16.0 kbps = 6.25% of 16-bit PCM (reduction 93.75%)
+  ep 1 batch 0/539 rec 2.5735 kl 0.040 loss_rate 0.31
+  ep 1 batch 50/539 rec 2.5496 kl 0.209 loss_rate 0.22
+  ep 1 batch 100/539 rec 2.4677 kl 0.456 loss_rate 0.01
+  ep 1 batch 150/539 rec 2.4261 kl 0.766 loss_rate 0.06
+  ep 1 batch 200/539 rec 2.3932 kl 1.184 loss_rate 0.12
+  ep 1 batch 250/539 rec 2.3778 kl 1.573 loss_rate 0.07
+  ep 1 batch 300/539 rec 2.3553 kl 1.870 loss_rate 0.00
+  ep 1 batch 350/539 rec 2.3517 kl 2.198 loss_rate 0.27
+  ep 1 batch 400/539 rec 2.3209 kl 2.291 loss_rate 0.14
+  ep 1 batch 450/539 rec 2.3186 kl 2.156 loss_rate 0.11
+  ep 1 batch 500/539 rec 2.2805 kl 2.318 loss_rate 0.00
+epoch 1: train rec 2.3959 | val rec @0% 2.2830 @10% 2.2883 @30% 2.3022 | 10.5 min
+  ep 2 batch 0/539 rec 2.2821 kl 2.488 loss_rate 0.05
+  ep 2 batch 50/539 rec 2.2906 kl 2.397 loss_rate 0.04
+  ep 2 batch 100/539 rec 2.2596 kl 2.444 loss_rate 0.00
+  ep 2 batch 150/539 rec 2.2887 kl 2.459 loss_rate 0.31
+  ep 2 batch 200/539 rec 2.2825 kl 2.486 loss_rate 0.20
+  ep 2 batch 250/539 rec 2.2598 kl 2.471 loss_rate 0.12
+  ep 2 batch 300/539 rec 2.2619 kl 2.476 loss_rate 0.22
+  ep 2 batch 350/539 rec 2.2660 kl 2.494 loss_rate 0.05
+  ep 2 batch 400/539 rec 2.2457 kl 2.373 loss_rate 0.00
+  ep 2 batch 450/539 rec 2.2727 kl 2.474 loss_rate 0.31
+  ep 2 batch 500/539 rec 2.2571 kl 2.495 loss_rate 0.22
+epoch 2: train rec 2.2678 | val rec @0% 2.2377 @10% 2.2422 @30% 2.2558 | 22.3 min
+  ep 3 batch 0/539 rec 2.2587 kl 2.498 loss_rate 0.23
+  ep 3 batch 50/539 rec 2.2452 kl 2.470 loss_rate 0.03
+  ep 3 batch 100/539 rec 2.2364 kl 2.622 loss_rate 0.22
+  ep 3 batch 150/539 rec 2.2397 kl 2.434 loss_rate 0.01
+  ep 3 batch 200/539 rec 2.2362 kl 2.515 loss_rate 0.00
+  ep 3 batch 250/539 rec 2.2415 kl 2.648 loss_rate 0.22
+  ep 3 batch 300/539 rec 2.2278 kl 2.557 loss_rate 0.00
+  ep 3 batch 350/539 rec 2.2465 kl 2.577 loss_rate 0.12
+  ep 3 batch 400/539 rec 2.2414 kl 2.456 loss_rate 0.15
+  ep 3 batch 450/539 rec 2.2389 kl 2.568 loss_rate 0.04
+  ep 3 batch 500/539 rec 2.2690 kl 2.579 loss_rate 0.35
+epoch 3: train rec 2.2415 | val rec @0% 2.2226 @10% 2.2269 @30% 2.2401 | 34.4 min
+  ep 4 batch 0/539 rec 2.2186 kl 2.642 loss_rate 0.15
+  ep 4 batch 50/539 rec 2.2471 kl 2.564 loss_rate 0.15
+  ep 4 batch 100/539 rec 2.2270 kl 2.597 loss_rate 0.25
+  ep 4 batch 150/539 rec 2.2570 kl 2.574 loss_rate 0.31
+  ep 4 batch 200/539 rec 2.2217 kl 2.589 loss_rate 0.00
+  ep 4 batch 250/539 rec 2.2393 kl 2.658 loss_rate 0.32
+  ep 4 batch 300/539 rec 2.2165 kl 2.663 loss_rate 0.00
+  ep 4 batch 350/539 rec 2.2523 kl 2.649 loss_rate 0.24
+  ep 4 batch 400/539 rec 2.2181 kl 2.651 loss_rate 0.02
+  ep 4 batch 450/539 rec 2.2450 kl 2.625 loss_rate 0.31
+  ep 4 batch 500/539 rec 2.2193 kl 2.648 loss_rate 0.00
+epoch 4: train rec 2.2296 | val rec @0% 2.2157 @10% 2.2196 @30% 2.2324 | 47.1 min
+  ep 5 batch 0/539 rec 2.2059 kl 2.716 loss_rate 0.07
+  ep 5 batch 50/539 rec 2.2363 kl 2.613 loss_rate 0.30
+  ep 5 batch 100/539 rec 2.2203 kl 2.669 loss_rate 0.30
+  ep 5 batch 150/539 rec 2.2248 kl 2.623 loss_rate 0.07
+  ep 5 batch 200/539 rec 2.2152 kl 2.635 loss_rate 0.00
+  ep 5 batch 250/539 rec 2.2158 kl 2.684 loss_rate 0.07
+  ep 5 batch 300/539 rec 2.2457 kl 2.663 loss_rate 0.31
+  ep 5 batch 350/539 rec 2.2238 kl 2.670 loss_rate 0.00
+  ep 5 batch 400/539 rec 2.2201 kl 2.661 loss_rate 0.09
+  ep 5 batch 450/539 rec 2.2548 kl 2.691 loss_rate 0.33
+  ep 5 batch 500/539 rec 2.2118 kl 2.627 loss_rate 0.00
+epoch 5: train rec 2.2228 | val rec @0% 2.2109 @10% 2.2148 @30% 2.2271 | 59.6 min
+  ep 6 batch 0/539 rec 2.2171 kl 2.725 loss_rate 0.15
+  ep 6 batch 50/539 rec 2.2140 kl 2.637 loss_rate 0.00
+  ep 6 batch 100/539 rec 2.2056 kl 2.630 loss_rate 0.23
+  ep 6 batch 150/539 rec 2.2301 kl 2.684 loss_rate 0.30
+  ep 6 batch 200/539 rec 2.2189 kl 2.642 loss_rate 0.20
+  ep 6 batch 250/539 rec 2.2058 kl 2.654 loss_rate 0.02
+  ep 6 batch 300/539 rec 2.2262 kl 2.620 loss_rate 0.23
+  ep 6 batch 350/539 rec 2.2406 kl 2.735 loss_rate 0.22
+  ep 6 batch 400/539 rec 2.2025 kl 2.637 loss_rate 0.03
+  ep 6 batch 450/539 rec 2.2419 kl 2.704 loss_rate 0.23
+  ep 6 batch 500/539 rec 2.2166 kl 2.742 loss_rate 0.18
+epoch 6: train rec 2.2155 | val rec @0% 2.2089 @10% 2.2128 @30% 2.2257 | 72.1 min
+  ep 7 batch 0/539 rec 2.1919 kl 2.635 loss_rate 0.00
+  ep 7 batch 50/539 rec 2.2154 kl 2.669 loss_rate 0.04
+  ep 7 batch 100/539 rec 2.2055 kl 2.671 loss_rate 0.28
+  ep 7 batch 150/539 rec 2.2298 kl 2.739 loss_rate 0.24
+  ep 7 batch 200/539 rec 2.2109 kl 2.613 loss_rate 0.14
+  ep 7 batch 250/539 rec 2.1993 kl 2.656 loss_rate 0.03
+  ep 7 batch 300/539 rec 2.2116 kl 2.691 loss_rate 0.23
+  ep 7 batch 350/539 rec 2.2135 kl 2.656 loss_rate 0.00
+  ep 7 batch 400/539 rec 2.2005 kl 2.629 loss_rate 0.10
+  ep 7 batch 450/539 rec 2.2081 kl 2.719 loss_rate 0.00
+  ep 7 batch 500/539 rec 2.2320 kl 2.681 loss_rate 0.28
+epoch 7: train rec 2.2112 | val rec @0% 2.2066 @10% 2.2103 @30% 2.2225 | 84.6 min
+  ep 8 batch 0/539 rec 2.1920 kl 2.767 loss_rate 0.13
+  ep 8 batch 50/539 rec 2.2086 kl 2.666 loss_rate 0.14
+  ep 8 batch 100/539 rec 2.1847 kl 2.702 loss_rate 0.00
+  ep 8 batch 150/539 rec 2.2040 kl 2.674 loss_rate 0.00
+  ep 8 batch 200/539 rec 2.2002 kl 2.679 loss_rate 0.00
+  ep 8 batch 250/539 rec 2.1924 kl 2.697 loss_rate 0.00
+  ep 8 batch 300/539 rec 2.2078 kl 2.682 loss_rate 0.13
+  ep 8 batch 350/539 rec 2.2186 kl 2.774 loss_rate 0.20
+  ep 8 batch 400/539 rec 2.1962 kl 2.627 loss_rate 0.10
+  ep 8 batch 450/539 rec 2.2096 kl 2.652 loss_rate 0.14
+  ep 8 batch 500/539 rec 2.1981 kl 2.709 loss_rate 0.00
+epoch 8: train rec 2.2074 | val rec @0% 2.2067 @10% 2.2104 @30% 2.2223 | 97.2 min
+  ep 9 batch 0/539 rec 2.2147 kl 2.683 loss_rate 0.26
+  ep 9 batch 50/539 rec 2.2009 kl 2.701 loss_rate 0.07
+  ep 9 batch 100/539 rec 2.1935 kl 2.718 loss_rate 0.24
+  ep 9 batch 150/539 rec 2.2167 kl 2.627 loss_rate 0.29
+  ep 9 batch 200/539 rec 2.1949 kl 2.646 loss_rate 0.00
+  ep 9 batch 250/539 rec 2.1997 kl 2.774 loss_rate 0.22
+  ep 9 batch 300/539 rec 2.1889 kl 2.672 loss_rate 0.00
+  ep 9 batch 350/539 rec 2.2039 kl 2.736 loss_rate 0.00
+  ep 9 batch 400/539 rec 2.1885 kl 2.599 loss_rate 0.01
+  ep 9 batch 450/539 rec 2.2126 kl 2.674 loss_rate 0.22
+  ep 9 batch 500/539 rec 2.1949 kl 2.741 loss_rate 0.00
+epoch 9: train rec 2.2031 | val rec @0% 2.2095 @10% 2.2128 @30% 2.2240 | 109.7 min
+  ep 10 batch 0/539 rec 2.1867 kl 2.686 loss_rate 0.15
+  ep 10 batch 50/539 rec 2.2039 kl 2.740 loss_rate 0.06
+  ep 10 batch 100/539 rec 2.1923 kl 2.682 loss_rate 0.25
+  ep 10 batch 150/539 rec 2.2235 kl 2.690 loss_rate 0.30
+  ep 10 batch 200/539 rec 2.1852 kl 2.660 loss_rate 0.00
+  ep 10 batch 250/539 rec 2.1998 kl 2.688 loss_rate 0.20
+  ep 10 batch 300/539 rec 2.2095 kl 2.735 loss_rate 0.27
+  ep 10 batch 350/539 rec 2.1956 kl 2.836 loss_rate 0.01
+  ep 10 batch 400/539 rec 2.1977 kl 2.696 loss_rate 0.32
+  ep 10 batch 450/539 rec 2.2171 kl 2.735 loss_rate 0.23
+  ep 10 batch 500/539 rec 2.2062 kl 2.723 loss_rate 0.19
+epoch 10: train rec 2.1956 | val rec @0% 2.2109 @10% 2.2140 @30% 2.2248 | 122.2 min
+  ep 11 batch 0/539 rec 2.1728 kl 2.789 loss_rate 0.12
+  ep 11 batch 50/539 rec 2.1992 kl 2.781 loss_rate 0.27
+  ep 11 batch 100/539 rec 2.1992 kl 2.746 loss_rate 0.22
+  ep 11 batch 150/539 rec 2.1754 kl 2.662 loss_rate 0.00
+  ep 11 batch 200/539 rec 2.1817 kl 2.634 loss_rate 0.16
+  ep 11 batch 250/539 rec 2.1898 kl 2.854 loss_rate 0.20
+  ep 11 batch 300/539 rec 2.1983 kl 2.707 loss_rate 0.26
+  ep 11 batch 350/539 rec 2.1865 kl 2.795 loss_rate 0.00
+  ep 11 batch 400/539 rec 2.1800 kl 2.743 loss_rate 0.30
+  ep 11 batch 450/539 rec 2.1833 kl 2.792 loss_rate 0.02
+  ep 11 batch 500/539 rec 2.1815 kl 2.701 loss_rate 0.06
+epoch 11: train rec 2.1846 | val rec @0% 2.2155 @10% 2.2183 @30% 2.2287 | 134.7 min
+  ep 12 batch 0/539 rec 2.1650 kl 2.720 loss_rate 0.06
+  ep 12 batch 50/539 rec 2.1718 kl 2.711 loss_rate 0.00
+  ep 12 batch 100/539 rec 2.1735 kl 2.759 loss_rate 0.23
+  ep 12 batch 150/539 rec 2.1655 kl 2.716 loss_rate 0.05
+  ep 12 batch 200/539 rec 2.1604 kl 2.761 loss_rate 0.00
+  ep 12 batch 250/539 rec 2.1775 kl 2.783 loss_rate 0.19
+  ep 12 batch 300/539 rec 2.1557 kl 2.761 loss_rate 0.00
+  ep 12 batch 350/539 rec 2.1764 kl 2.759 loss_rate 0.00
+  ep 12 batch 400/539 rec 2.1673 kl 2.745 loss_rate 0.05
+  ep 12 batch 450/539 rec 2.1687 kl 2.714 loss_rate 0.01
+  ep 12 batch 500/539 rec 2.1679 kl 2.765 loss_rate 0.03
+epoch 12: train rec 2.1749 | val rec @0% 2.2220 @10% 2.2247 @30% 2.2347 | 147.3 min
+  ep 13 batch 0/539 rec 2.1522 kl 2.760 loss_rate 0.12
+  ep 13 batch 50/539 rec 2.1693 kl 2.742 loss_rate 0.03
+  ep 13 batch 100/539 rec 2.1643 kl 2.775 loss_rate 0.20
+  ep 13 batch 150/539 rec 2.1517 kl 2.756 loss_rate 0.00
+  ep 13 batch 200/539 rec 2.1677 kl 2.775 loss_rate 0.13
+  ep 13 batch 250/539 rec 2.1586 kl 2.807 loss_rate 0.23
+  ep 13 batch 300/539 rec 2.1446 kl 2.764 loss_rate 0.00
+  ep 13 batch 350/539 rec 2.1638 kl 2.775 loss_rate 0.00
+  ep 13 batch 400/539 rec 2.1511 kl 2.765 loss_rate 0.14
+  ep 13 batch 450/539 rec 2.1632 kl 2.736 loss_rate 0.09
+  ep 13 batch 500/539 rec 2.1810 kl 2.793 loss_rate 0.30
+epoch 13: train rec 2.1657 | val rec @0% 2.2275 @10% 2.2302 @30% 2.2401 | 160.0 min
+  ep 14 batch 0/539 rec 2.1365 kl 2.781 loss_rate 0.00
+  ep 14 batch 50/539 rec 2.1493 kl 2.744 loss_rate 0.00
+  ep 14 batch 100/539 rec 2.1438 kl 2.766 loss_rate 0.02
+  ep 14 batch 150/539 rec 2.1497 kl 2.799 loss_rate 0.06
+  ep 14 batch 200/539 rec 2.1426 kl 2.783 loss_rate 0.00
+  ep 14 batch 250/539 rec 2.1315 kl 2.805 loss_rate 0.08
+  ep 14 batch 300/539 rec 2.1521 kl 2.766 loss_rate 0.14
+  ep 14 batch 350/539 rec 2.1529 kl 2.839 loss_rate 0.00
+  ep 14 batch 400/539 rec 2.1575 kl 2.825 loss_rate 0.30
+  ep 14 batch 450/539 rec 2.1502 kl 2.776 loss_rate 0.06
+  ep 14 batch 500/539 rec 2.1469 kl 2.789 loss_rate 0.00
+epoch 14: train rec 2.1561 | val rec @0% 2.2317 @10% 2.2343 @30% 2.2438 | 172.7 min
+  ep 15 batch 0/539 rec 2.1534 kl 2.772 loss_rate 0.15
+  ep 15 batch 50/539 rec 2.1770 kl 2.843 loss_rate 0.21
+  ep 15 batch 100/539 rec 2.1326 kl 2.755 loss_rate 0.00
+  ep 15 batch 150/539 rec 2.1316 kl 2.759 loss_rate 0.00
+  ep 15 batch 200/539 rec 2.1339 kl 2.771 loss_rate 0.00
+  ep 15 batch 250/539 rec 2.1263 kl 2.828 loss_rate 0.13
+  ep 15 batch 300/539 rec 2.1387 kl 2.800 loss_rate 0.11
+  ep 15 batch 350/539 rec 2.1471 kl 2.800 loss_rate 0.02
+  ep 15 batch 400/539 rec 2.1230 kl 2.837 loss_rate 0.00
+  ep 15 batch 450/539 rec 2.1718 kl 2.773 loss_rate 0.20
+  ep 15 batch 500/539 rec 2.1973 kl 2.818 loss_rate 0.35
+epoch 15: train rec 2.1488 | val rec @0% 2.2342 @10% 2.2367 @30% 2.2457 | 185.4 min
+  ep 16 batch 0/539 rec 2.1199 kl 2.809 loss_rate 0.00
+  ep 16 batch 50/539 rec 2.1301 kl 2.805 loss_rate 0.00
+  ep 16 batch 100/539 rec 2.1320 kl 2.784 loss_rate 0.09
+  ep 16 batch 150/539 rec 2.1431 kl 2.826 loss_rate 0.21
+  ep 16 batch 200/539 rec 2.1482 kl 2.819 loss_rate 0.15
+  ep 16 batch 250/539 rec 2.1523 kl 2.795 loss_rate 0.34
+  ep 16 batch 300/539 rec 2.1716 kl 2.810 loss_rate 0.33
+  ep 16 batch 350/539 rec 2.1373 kl 2.818 loss_rate 0.00
+  ep 16 batch 400/539 rec 2.1316 kl 2.824 loss_rate 0.20
+  ep 16 batch 450/539 rec 2.1647 kl 2.819 loss_rate 0.29
+  ep 16 batch 500/539 rec 2.1408 kl 2.846 loss_rate 0.05
+epoch 16: train rec 2.1442 | val rec @0% 2.2387 @10% 2.2411 @30% 2.2498 | 198.3 min
+  ep 17 batch 0/539 rec 2.1140 kl 2.807 loss_rate 0.00
+  ep 17 batch 50/539 rec 2.1359 kl 2.831 loss_rate 0.16
+  ep 17 batch 100/539 rec 2.1714 kl 2.807 loss_rate 0.26
+  ep 17 batch 150/539 rec 2.1474 kl 2.824 loss_rate 0.26
+  ep 17 batch 200/539 rec 2.1230 kl 2.819 loss_rate 0.00
+  ep 17 batch 250/539 rec 2.1110 kl 2.821 loss_rate 0.10
+  ep 17 batch 300/539 rec 2.1505 kl 2.831 loss_rate 0.31
+  ep 17 batch 350/539 rec 2.1566 kl 2.857 loss_rate 0.24
+  ep 17 batch 400/539 rec 2.1397 kl 2.828 loss_rate 0.28
+  ep 17 batch 450/539 rec 2.1432 kl 2.845 loss_rate 0.16
+  ep 17 batch 500/539 rec 2.1606 kl 2.836 loss_rate 0.30
+epoch 17: train rec 2.1408 | val rec @0% 2.2399 @10% 2.2422 @30% 2.2506 | 211.3 min
+  ep 18 batch 0/539 rec 2.1519 kl 2.846 loss_rate 0.25
+  ep 18 batch 50/539 rec 2.1345 kl 2.866 loss_rate 0.10
+  ep 18 batch 100/539 rec 2.1233 kl 2.830 loss_rate 0.08
+  ep 18 batch 150/539 rec 2.1162 kl 2.831 loss_rate 0.00
+  ep 18 batch 200/539 rec 2.1357 kl 2.836 loss_rate 0.08
+  ep 18 batch 250/539 rec 2.1251 kl 2.842 loss_rate 0.14
+  ep 18 batch 300/539 rec 2.1369 kl 2.850 loss_rate 0.19
+  ep 18 batch 350/539 rec 2.1577 kl 2.851 loss_rate 0.20
+  ep 18 batch 400/539 rec 2.1741 kl 2.833 loss_rate 0.35
+  ep 18 batch 450/539 rec 2.1598 kl 2.850 loss_rate 0.31
+  ep 18 batch 500/539 rec 2.1414 kl 2.845 loss_rate 0.18
+epoch 18: train rec 2.1376 | val rec @0% 2.2400 @10% 2.2422 @30% 2.2509 | 224.4 min
+  ep 19 batch 0/539 rec 2.1080 kl 2.871 loss_rate 0.00
+  ep 19 batch 50/539 rec 2.1554 kl 2.857 loss_rate 0.19
+  ep 19 batch 100/539 rec 2.1562 kl 2.841 loss_rate 0.22
+  ep 19 batch 150/539 rec 2.1218 kl 2.821 loss_rate 0.10
+  ep 19 batch 200/539 rec 2.1291 kl 2.835 loss_rate 0.05
+  ep 19 batch 250/539 rec 2.1114 kl 2.834 loss_rate 0.07
+  ep 19 batch 300/539 rec 2.1405 kl 2.846 loss_rate 0.28
+  ep 19 batch 350/539 rec 2.1795 kl 2.849 loss_rate 0.29
+  ep 19 batch 400/539 rec 2.1437 kl 2.855 loss_rate 0.34
+  ep 19 batch 450/539 rec 2.1257 kl 2.846 loss_rate 0.01
+  ep 19 batch 500/539 rec 2.1254 kl 2.850 loss_rate 0.00
+epoch 19: train rec 2.1357 | val rec @0% 2.2404 @10% 2.2425 @30% 2.2509 | 237.6 min
+  ep 20 batch 0/539 rec 2.1066 kl 2.874 loss_rate 0.00
+  ep 20 batch 50/539 rec 2.1468 kl 2.870 loss_rate 0.30
+  ep 20 batch 100/539 rec 2.1144 kl 2.850 loss_rate 0.00
+  ep 20 batch 150/539 rec 2.1157 kl 2.840 loss_rate 0.02
+  ep 20 batch 200/539 rec 2.1300 kl 2.847 loss_rate 0.14
+  ep 20 batch 250/539 rec 2.1225 kl 2.854 loss_rate 0.22
+  ep 20 batch 300/539 rec 2.1374 kl 2.855 loss_rate 0.20
+  ep 20 batch 350/539 rec 2.1288 kl 2.843 loss_rate 0.00
+  ep 20 batch 400/539 rec 2.1309 kl 2.842 loss_rate 0.25
+  ep 20 batch 450/539 rec 2.1626 kl 2.843 loss_rate 0.20
+  ep 20 batch 500/539 rec 2.1247 kl 2.835 loss_rate 0.00
+epoch 20: train rec 2.1334 | val rec @0% 2.2401 @10% 2.2421 @30% 2.2506 | 249.8 min
+done. best checkpoint: runs/vae64/best.pt

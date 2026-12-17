@@ -1,0 +1,44 @@
+/Users/emineatalay/Projects/github/makam-semcom/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/Users/emineatalay/Projects/github/makam-semcom/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+initialised from runs/dac64/best.pt (epoch 15)
+device mps | train clips 17251 | val clips 512 | params 22.0 M
+transmitted bitrate 12.8 kbps = 5.00% of 16-bit PCM (reduction 95.00%)
+  ep 1 batch 0/539 rec 1.7258 kl 3.862 loss_rate 0.31 audio 1.036
+  ep 1 batch 50/539 rec 1.4856 kl 4.601 loss_rate 0.00 audio 1.508
+  ep 1 batch 100/539 rec 1.5511 kl 4.056 loss_rate 0.00 audio 1.533
+  ep 1 batch 150/539 rec 1.6882 kl 4.182 loss_rate 0.19 audio 1.537
+  ep 1 batch 200/539 rec 1.7181 kl 4.093 loss_rate 0.18 audio 1.536
+  ep 1 batch 250/539 rec 1.7973 kl 4.306 loss_rate 0.31 audio 1.528
+  ep 1 batch 300/539 rec 1.6568 kl 4.058 loss_rate 0.05 audio 1.529
+  ep 1 batch 350/539 rec 1.7599 kl 4.217 loss_rate 0.20 audio 1.524
+  ep 1 batch 400/539 rec 1.5611 kl 4.149 loss_rate 0.00 audio 1.518
+  ep 1 batch 450/539 rec 1.5510 kl 3.869 loss_rate 0.00 audio 1.511
+  ep 1 batch 500/539 rec 1.7000 kl 4.072 loss_rate 0.19 audio 1.508
+epoch 1: train rec 1.6634 | val rec @0% 1.5870 @10% 1.6710 @30% 1.8416 | 34.9 min
+  ep 2 batch 0/539 rec 1.5643 kl 4.241 loss_rate 0.00 audio 0.669
+  ep 2 batch 50/539 rec 1.5456 kl 3.979 loss_rate 0.00 audio 1.420
+  ep 2 batch 100/539 rec 1.6667 kl 3.990 loss_rate 0.13 audio 1.438
+  ep 2 batch 150/539 rec 1.6846 kl 3.977 loss_rate 0.16 audio 1.435
+  ep 2 batch 200/539 rec 1.6301 kl 4.355 loss_rate 0.13 audio 1.433
+  ep 2 batch 250/539 rec 1.7106 kl 4.119 loss_rate 0.19 audio 1.429
+  ep 2 batch 300/539 rec 1.5033 kl 4.139 loss_rate 0.00 audio 1.428
+  ep 2 batch 350/539 rec 1.5536 kl 3.987 loss_rate 0.00 audio 1.426
+  ep 2 batch 400/539 rec 1.7607 kl 4.168 loss_rate 0.23 audio 1.425
+  ep 2 batch 450/539 rec 1.5035 kl 4.149 loss_rate 0.00 audio 1.423
+  ep 2 batch 500/539 rec 1.6030 kl 3.990 loss_rate 0.12 audio 1.424
+epoch 2: train rec 1.6531 | val rec @0% 1.5281 @10% 1.6183 @30% 1.8010 | 69.2 min
+  ep 3 batch 0/539 rec 1.7580 kl 4.089 loss_rate 0.30 audio 0.780
+  ep 3 batch 50/539 rec 1.5288 kl 3.989 loss_rate 0.02 audio 1.388
+  ep 3 batch 100/539 rec 1.7164 kl 4.113 loss_rate 0.22 audio 1.396
+  ep 3 batch 150/539 rec 1.4963 kl 4.026 loss_rate 0.03 audio 1.400
+  ep 3 batch 200/539 rec 1.7844 kl 4.019 loss_rate 0.33 audio 1.393
+  ep 3 batch 250/539 rec 1.6367 kl 4.076 loss_rate 0.16 audio 1.390
+  ep 3 batch 300/539 rec 1.6217 kl 4.020 loss_rate 0.17 audio 1.388
+  ep 3 batch 350/539 rec 1.6974 kl 4.058 loss_rate 0.19 audio 1.387
+  ep 3 batch 400/539 rec 1.6045 kl 4.041 loss_rate 0.12 audio 1.389
+  ep 3 batch 450/539 rec 1.7463 kl 4.056 loss_rate 0.28 audio 1.389
+  ep 3 batch 500/539 rec 1.4860 kl 4.014 loss_rate 0.00 audio 1.388
+epoch 3: train rec 1.6201 | val rec @0% 1.5097 @10% 1.6008 @30% 1.7854 | 103.1 min
+done. best checkpoint: runs/dac64_ft/best.pt

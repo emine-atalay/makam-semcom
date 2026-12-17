@@ -9,3 +9,7 @@ __pycache__/
 *.pt
 runs/
 .DS_Store
+listening_test/
+listening_test/
+listening_ordered/
+Dinleme_Testi_Formu*.xlsx

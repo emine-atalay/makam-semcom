@@ -1,0 +1,151 @@
+/Users/emineatalay/Projects/github/makam-semcom/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/Users/emineatalay/Projects/github/makam-semcom/.venv/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+device mps | train clips 17251 | val clips 512 | params 13.7 M
+transmitted bitrate 6.0 kbps = 2.34% of 16-bit PCM (reduction 97.66%) | algorithmic latency 240 ms
+  ep 1 batch 0/539 loss 2.6806 rate 0.18
+  ep 1 batch 50/539 loss 2.5500 rate 0.17
+  ep 1 batch 100/539 loss 2.4742 rate 0.07
+  ep 1 batch 150/539 loss 2.4681 rate 0.10
+  ep 1 batch 200/539 loss 2.4355 rate 0.06
+  ep 1 batch 250/539 loss 2.4527 rate 0.17
+  ep 1 batch 300/539 loss 2.3836 rate 0.14
+  ep 1 batch 350/539 loss 2.4147 rate 0.29
+  ep 1 batch 400/539 loss 2.3947 rate 0.20
+  ep 1 batch 450/539 loss 2.3481 rate 0.30
+  ep 1 batch 500/539 loss 2.3220 rate 0.28
+epoch 1: train 2.4325 | val lost-frame error @10% 2.3481 (repeat 4.1583) @30% 2.3651 (repeat 4.1724) | 10.0 min
+  ep 2 batch 0/539 loss 2.3603 rate 0.27
+  ep 2 batch 50/539 loss 2.3294 rate 0.26
+  ep 2 batch 100/539 loss 2.3780 rate 0.14
+  ep 2 batch 150/539 loss 2.3023 rate 0.25
+  ep 2 batch 200/539 loss 2.3124 rate 0.20
+  ep 2 batch 250/539 loss 2.3645 rate 0.16
+  ep 2 batch 300/539 loss 2.3247 rate 0.38
+  ep 2 batch 350/539 loss 2.3180 rate 0.30
+  ep 2 batch 400/539 loss 2.3084 rate 0.32
+  ep 2 batch 450/539 loss 2.2776 rate 0.28
+  ep 2 batch 500/539 loss 2.2489 rate 0.07
+epoch 2: train 2.3330 | val lost-frame error @10% 2.2937 (repeat 4.1583) @30% 2.3156 (repeat 4.1724) | 21.2 min
+  ep 3 batch 0/539 loss 2.2401 rate 0.05
+  ep 3 batch 50/539 loss 2.2536 rate 0.14
+  ep 3 batch 100/539 loss 2.3185 rate 0.31
+  ep 3 batch 150/539 loss 2.2308 rate 0.17
+  ep 3 batch 200/539 loss 2.2004 rate 0.14
+  ep 3 batch 250/539 loss 2.3253 rate 0.17
+  ep 3 batch 300/539 loss 2.3252 rate 0.40
+  ep 3 batch 350/539 loss 2.3277 rate 0.37
+  ep 3 batch 400/539 loss 2.1830 rate 0.11
+  ep 3 batch 450/539 loss 2.3253 rate 0.20
+  ep 3 batch 500/539 loss 2.2595 rate 0.40
+epoch 3: train 2.2901 | val lost-frame error @10% 2.2489 (repeat 4.1583) @30% 2.2777 (repeat 4.1724) | 33.3 min
+  ep 4 batch 0/539 loss 2.2378 rate 0.34
+  ep 4 batch 50/539 loss 2.3109 rate 0.05
+  ep 4 batch 100/539 loss 2.2033 rate 0.05
+  ep 4 batch 150/539 loss 2.2469 rate 0.23
+  ep 4 batch 200/539 loss 2.2572 rate 0.38
+  ep 4 batch 250/539 loss 2.3122 rate 0.39
+  ep 4 batch 300/539 loss 2.2090 rate 0.16
+  ep 4 batch 350/539 loss 2.3113 rate 0.34
+  ep 4 batch 400/539 loss 2.3077 rate 0.20
+  ep 4 batch 450/539 loss 2.1724 rate 0.15
+  ep 4 batch 500/539 loss 2.3205 rate 0.34
+epoch 4: train 2.2642 | val lost-frame error @10% 2.2198 (repeat 4.1583) @30% 2.2512 (repeat 4.1724) | 45.0 min
+  ep 5 batch 0/539 loss 2.3131 rate 0.11
+  ep 5 batch 50/539 loss 2.1746 rate 0.09
+  ep 5 batch 100/539 loss 2.3197 rate 0.29
+  ep 5 batch 150/539 loss 2.2778 rate 0.24
+  ep 5 batch 200/539 loss 2.1810 rate 0.20
+  ep 5 batch 250/539 loss 2.2132 rate 0.35
+  ep 5 batch 300/539 loss 2.3210 rate 0.05
+  ep 5 batch 350/539 loss 2.2850 rate 0.16
+  ep 5 batch 400/539 loss 2.3101 rate 0.17
+  ep 5 batch 450/539 loss 2.2951 rate 0.26
+  ep 5 batch 500/539 loss 2.2967 rate 0.24
+epoch 5: train 2.2403 | val lost-frame error @10% 2.1951 (repeat 4.1583) @30% 2.2294 (repeat 4.1724) | 56.3 min
+  ep 6 batch 0/539 loss 2.1505 rate 0.22
+  ep 6 batch 50/539 loss 2.1671 rate 0.15
+  ep 6 batch 100/539 loss 2.2690 rate 0.18
+  ep 6 batch 150/539 loss 2.1953 rate 0.10
+  ep 6 batch 200/539 loss 2.1838 rate 0.22
+  ep 6 batch 250/539 loss 2.1598 rate 0.25
+  ep 6 batch 300/539 loss 2.1770 rate 0.17
+  ep 6 batch 350/539 loss 2.2502 rate 0.10
+  ep 6 batch 400/539 loss 2.1561 rate 0.08
+  ep 6 batch 450/539 loss 2.2408 rate 0.18
+  ep 6 batch 500/539 loss 2.1397 rate 0.16
+epoch 6: train 2.2308 | val lost-frame error @10% 2.1849 (repeat 4.1583) @30% 2.2224 (repeat 4.1724) | 67.8 min
+  ep 7 batch 0/539 loss 2.1888 rate 0.29
+  ep 7 batch 50/539 loss 2.2985 rate 0.16
+  ep 7 batch 100/539 loss 2.2685 rate 0.13
+  ep 7 batch 150/539 loss 2.1705 rate 0.21
+  ep 7 batch 200/539 loss 2.2968 rate 0.20
+  ep 7 batch 250/539 loss 2.1314 rate 0.13
+  ep 7 batch 300/539 loss 2.1862 rate 0.35
+  ep 7 batch 350/539 loss 2.1694 rate 0.24
+  ep 7 batch 400/539 loss 2.2690 rate 0.30
+  ep 7 batch 450/539 loss 2.1605 rate 0.29
+  ep 7 batch 500/539 loss 2.2823 rate 0.37
+epoch 7: train 2.2150 | val lost-frame error @10% 2.1698 (repeat 4.1583) @30% 2.2086 (repeat 4.1724) | 79.5 min
+  ep 8 batch 0/539 loss 2.1278 rate 0.14
+  ep 8 batch 50/539 loss 2.2509 rate 0.13
+  ep 8 batch 100/539 loss 2.2441 rate 0.28
+  ep 8 batch 150/539 loss 2.0953 rate 0.09
+  ep 8 batch 200/539 loss 2.2680 rate 0.33
+  ep 8 batch 250/539 loss 2.2565 rate 0.22
+  ep 8 batch 300/539 loss 2.2452 rate 0.33
+  ep 8 batch 350/539 loss 2.1608 rate 0.25
+  ep 8 batch 400/539 loss 2.1409 rate 0.14
+  ep 8 batch 450/539 loss 2.2745 rate 0.30
+  ep 8 batch 500/539 loss 2.1027 rate 0.21
+epoch 8: train 2.2030 | val lost-frame error @10% 2.1600 (repeat 4.1583) @30% 2.2001 (repeat 4.1724) | 91.3 min
+  ep 9 batch 0/539 loss 2.1696 rate 0.33
+  ep 9 batch 50/539 loss 2.1131 rate 0.08
+  ep 9 batch 100/539 loss 2.0847 rate 0.14
+  ep 9 batch 150/539 loss 2.2516 rate 0.40
+  ep 9 batch 200/539 loss 2.1502 rate 0.23
+  ep 9 batch 250/539 loss 2.1183 rate 0.21
+  ep 9 batch 300/539 loss 2.2586 rate 0.11
+  ep 9 batch 350/539 loss 2.0859 rate 0.17
+  ep 9 batch 400/539 loss 2.1131 rate 0.14
+  ep 9 batch 450/539 loss 2.1568 rate 0.36
+  ep 9 batch 500/539 loss 2.2235 rate 0.34
+epoch 9: train 2.1973 | val lost-frame error @10% 2.1520 (repeat 4.1583) @30% 2.1927 (repeat 4.1724) | 103.1 min
+  ep 10 batch 0/539 loss 2.1762 rate 0.37
+  ep 10 batch 50/539 loss 2.2563 rate 0.22
+  ep 10 batch 100/539 loss 2.2328 rate 0.36
+  ep 10 batch 150/539 loss 2.0809 rate 0.12
+  ep 10 batch 200/539 loss 2.1487 rate 0.32
+  ep 10 batch 250/539 loss 2.1399 rate 0.24
+  ep 10 batch 300/539 loss 2.1263 rate 0.26
+  ep 10 batch 350/539 loss 2.0922 rate 0.21
+  ep 10 batch 400/539 loss 2.1276 rate 0.16
+  ep 10 batch 450/539 loss 2.1385 rate 0.31
+  ep 10 batch 500/539 loss 2.2437 rate 0.19
+epoch 10: train 2.1832 | val lost-frame error @10% 2.1455 (repeat 4.1583) @30% 2.1877 (repeat 4.1724) | 115.0 min
+  ep 11 batch 0/539 loss 2.2310 rate 0.17
+  ep 11 batch 50/539 loss 2.2456 rate 0.40
+  ep 11 batch 100/539 loss 2.2390 rate 0.30
+  ep 11 batch 150/539 loss 2.3046 rate 0.05
+  ep 11 batch 200/539 loss 2.2390 rate 0.18
+  ep 11 batch 250/539 loss 2.1548 rate 0.40
+  ep 11 batch 300/539 loss 2.2623 rate 0.08
+  ep 11 batch 350/539 loss 2.1237 rate 0.16
+  ep 11 batch 400/539 loss 2.2508 rate 0.39
+  ep 11 batch 450/539 loss 2.1508 rate 0.33
+  ep 11 batch 500/539 loss 2.2680 rate 0.28
+epoch 11: train 2.1841 | val lost-frame error @10% 2.1427 (repeat 4.1583) @30% 2.1852 (repeat 4.1724) | 127.0 min
+  ep 12 batch 0/539 loss 2.1448 rate 0.23
+  ep 12 batch 50/539 loss 2.2229 rate 0.16
+  ep 12 batch 100/539 loss 2.1362 rate 0.17
+  ep 12 batch 150/539 loss 2.2356 rate 0.24
+  ep 12 batch 200/539 loss 2.2392 rate 0.29
+  ep 12 batch 250/539 loss 2.1618 rate 0.36
+  ep 12 batch 300/539 loss 2.1563 rate 0.33
+  ep 12 batch 350/539 loss 2.2285 rate 0.07
+  ep 12 batch 400/539 loss 2.2510 rate 0.15
+  ep 12 batch 450/539 loss 2.2420 rate 0.29
+  ep 12 batch 500/539 loss 2.0902 rate 0.22
+epoch 12: train 2.1744 | val lost-frame error @10% 2.1420 (repeat 4.1583) @30% 2.1846 (repeat 4.1724) | 139.0 min
+done. best checkpoint: runs/conceal/best.pt
